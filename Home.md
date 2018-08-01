@@ -6,3 +6,5 @@ C'est un exemple de Wiki où l'on trouve de tout ;)
 
 
     ?>
+
+`echo "--+--";`
